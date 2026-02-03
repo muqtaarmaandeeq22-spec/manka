@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Delicious Food Service</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <h1>Delicious Food Service</h1>
+    </div>
+
+    <div class="imageSection">
+        <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=300">
+        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=300">
+        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=300">
+    </div>
+
+    <div class="discount">
+        Save upto 35% Discount
+    </div>
+
+    <div class="orderBox">
+
+        <h3>Make Order</h3>
+
+        <label>Food Name</label>
+        <input type="text" id="food">
+
+        <label>Price</label>
+        <input type="number" id="price">
+
+        <label>Quantity</label>
+        <input type="number" id="qty">
+
+        <button onclick="addOrder()">Order Now</button>
+
+        <p id="msg"></p>
+
+    </div>
+
+    <div class="resultBox">
+        <h3>Your Orders</h3>
+        <ul id="list"></ul>
+        <h3>Total Bill: $<span id="total">0</span></h3>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
